@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão do tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <input class="nome-cidade" type="text" placeholder="Digite o nome da cidade">
+            <button class="botao" onclick="buscar()"><img id="imgLupa" src="https://www.svgrepo.com/show/488200/find.svg" alt="lupa"></button>
+        <div class="smallContainer">
+            <h2 class="cidade">Tempo em </h2>
+            <p class="temp">21°</p>
+            <div class="small-box">
+                <p>
+                    <img src="https://openweathermap.org/img/wn/04n.png" alt="nuvem" class="img-previsao"</p>
+                <p class="estado-tempo">Nublado</p>
+            </div>
+            <p class="umidade"> Umidade:</p>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
